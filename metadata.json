@@ -1,0 +1,6 @@
+{
+  "name": "Bastión Solar",
+  "description": "Juego de acción y defensa de arena en 2D. Protege el Faro Solar, descubre secretos ocultos y toma decisiones tácticas entre oleadas para sumar la máxima puntuación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
